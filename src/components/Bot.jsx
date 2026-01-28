@@ -18,7 +18,7 @@ function Bot() {
     setLoading(true);
 
     try {
-      const res = await axios.post("http://localhost:5000/bot/v1/message", {
+      const res = await axios.post("https://chat-bot-server-navy.vercel.app/bot/v1/message", {
         text: input,
       });
 
